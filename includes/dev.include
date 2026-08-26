@@ -17,6 +17,7 @@ add_dev_if_exists /dev/dri
 add_dev_if_exists /dev/ntsync
 add_dev_if_exists /dev/uinput
 add_dev_if_exists /dev/kvm
+add_dev_if_exists /dev/bus/usb
 
 # gamescope mode, requires seatd running and the socket accessible for your current user
 # steam has to be initialized already as well, otherwise it'll get stuck for not being able to communicate with NetworkManager
