@@ -22,3 +22,7 @@ then
 	AUDIO="$AUDIO --env PIPEWIRE_REMOTE=$PIPEWIRE_REMOTE"
 	AUDIO="$AUDIO -v '${XDG_RUNTIME_DIR}/$PIPEWIRE_REMOTE':'${XDG_RUNTIME_DIR}/$PIPEWIRE_REMOTE'"
 fi
+
+#qemu wants this for some reason
+mkdir -p "$XDG_CUSTOM"/pulse
+touch "$XDG_CUSTOM"/pulse/pid
